@@ -1,0 +1,6 @@
+Solution Path:
+Node: Up | f: 5 | g: 1 | h: 4
+Node: Up | f: 5 | g: 2 | h: 3
+Node: Up | f: 6 | g: 4 | h: 2
+Node: Up | f: 6 | g: 5 | h: 1
+Node: Up | f: 6 | g: 6 | h: 0

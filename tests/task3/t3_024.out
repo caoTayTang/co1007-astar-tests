@@ -1,0 +1,5 @@
+Solution Path:
+Node: (34,65) | f: 61 | g: 0 | h: 61 | pSafe: 1
+Node: (70,62) | f: 89 | g: 63 | h: 26 | pSafe: 0.56
+Node: (41,51) | f: 171.4 | g: 105.4 | h: 66 | pSafe: 0.5096
+Node: (94,64) | f: 195.4 | g: 195.4 | h: 0 | pSafe: 0.30576

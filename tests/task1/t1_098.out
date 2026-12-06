@@ -1,0 +1,5 @@
+Solution Path:
+Node: 0 | f: 0.9 | g: 0 | h: 0.9
+Node: 4 | f: 1.4 | g: 0.8 | h: 0.6
+Node: 16 | f: 7.9 | g: 7.6 | h: 0.3
+Node: 26 | f: 8.5 | g: 8.5 | h: 0

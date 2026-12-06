@@ -1,0 +1,17 @@
+Solution Path:
+Node: Up-Left | f: 29.5 | g: 1.5 | h: 28
+Node: Up-Left | f: 29 | g: 3 | h: 26
+Node: Up-Left | f: 28.5 | g: 4.5 | h: 24
+Node: Up-Left | f: 28 | g: 6 | h: 22
+Node: Up-Left | f: 27.5 | g: 7.5 | h: 20
+Node: Up-Left | f: 27 | g: 9 | h: 18
+Node: Up-Left | f: 26.5 | g: 10.5 | h: 16
+Node: Up-Left | f: 26 | g: 12 | h: 14
+Node: Up-Left | f: 25.5 | g: 13.5 | h: 12
+Node: Up-Left | f: 25 | g: 15 | h: 10
+Node: Up-Left | f: 24.5 | g: 16.5 | h: 8
+Node: Up-Left | f: 24 | g: 18 | h: 6
+Node: Up-Left | f: 23.5 | g: 19.5 | h: 4
+Node: Up-Left | f: 23 | g: 21 | h: 2
+Node: Up | f: 23 | g: 22 | h: 1
+Node: Up | f: 23 | g: 23 | h: 0
