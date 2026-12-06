@@ -27,7 +27,16 @@ Một vài lệnh hay dùng:
 | Test | Kiểm tra gì | Fail nghĩa là |
 |---|---|---|
 | `test_valid` | Kiểm tra độc lập bằng Python, không dựa vào lời giải nào: đường đi hợp lệ (có cạnh, không vào vật cản, không cắt góc ở Task 4…), g/h/f/pSafe đúng công thức, và **đường phải tối ưu** khi h không đoán quá (so với Dijkstra) | Sai thật |
-| `test_exact` | Output giống từng ký tự với file `.out` (sinh từ một bài đã qua toàn bộ testcase LMS, kể cả test ẩn) | Nếu `test_valid` vẫn qua: thường là khác **tie-break** hoặc khác **quy ước** (xem dưới) |
+| `test_exact` | Output giống từng ký tự với `tests/output/taskN/<id>.txt` (sinh từ một bài đã qua toàn bộ testcase LMS, kể cả test ẩn) | Nếu `test_valid` vẫn qua: thường là khác **tie-break** hoặc khác **quy ước** (xem dưới) |
+
+## Cấu trúc
+
+```
+tests/
+├── cases.json          # mô tả từng case
+├── input/task1..5/     # t1_001.txt … (đọc bởi harness/runner.cpp)
+└── output/task1..5/    # output mẫu cùng tên
+```
 
 ## Các case
 
@@ -41,7 +50,7 @@ Một vài lệnh hay dùng:
 
 Mô tả từng case nằm trong `tests/cases.json` (và hiện ra khi test fail). Ví dụ whitebox: start == goal, goal không tới được, phí nghẽn đổi đường, w_min < 1, chia nguyên `|Δz|/100`, λ ngay điểm hoà, cạnh rủi ro 1, cắt góc bị chặn (Task 4) / được phép (Task 5), Up → Up-Right có tính uốn, lưới 100×100, 4×25…
 
-## Quy ước mà file `.out` dùng
+## Quy ước mà output mẫu dùng
 
 Theo đề và Q&A của môn:
 
@@ -59,6 +68,6 @@ Những quy ước sau chưa được xác nhận trên LMS, nên fail ở các 
 ## Cho người bảo trì
 
 ```bash
-python3 gen.py                                   # sinh lại tests/*.in (seed cố định)
-.venv/bin/python make_expected.py --ref <bài tham chiếu>   # sinh tests/*.out
+python3 gen.py                                   # sinh lại tests/input (seed cố định)
+.venv/bin/python make_expected.py --ref <bài tham chiếu>   # sinh tests/output
 ```

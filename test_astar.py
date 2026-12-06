@@ -1,7 +1,7 @@
 """Two tests per case:
   test_valid  independent check: path legal, g/h/f/pSafe follow the formulas,
               optimal whenever h never overestimates. Any correct solution passes.
-  test_exact  output identical to the expected .out file (a solution that passed
+  test_exact  output identical to tests/output/taskN/<id>.txt (a solution that passed
               every LMS CodeRunner test). A failure here with test_valid passing
               usually means a different tie-break or a different convention.
 """
@@ -21,7 +21,7 @@ IDS = [c["id"] for c in CASES]
 
 @functools.lru_cache(maxsize=None)
 def run(runner, cid, task):
-    inp = (ROOT / "tests" / f"task{task}" / f"{cid}.in").read_text()
+    inp = (ROOT / "tests" / "input" / f"task{task}" / f"{cid}.txt").read_text()
     r = subprocess.run([str(runner)], input=inp, capture_output=True, text=True, timeout=10)
     assert r.returncode == 0, f"runner crashed (exit {r.returncode}):\n{r.stderr}"
     return inp, r.stdout
@@ -43,6 +43,6 @@ def test_valid(runner, case):
 @pytest.mark.parametrize("case", CASES, ids=IDS)
 def test_exact(runner, case):
     inp, out = run(runner, case["id"], case["task"])
-    want = (ROOT / "tests" / f"task{case['task']}" / f"{case['id']}.out").read_text()
+    want = (ROOT / "tests" / "output" / f"task{case['task']}" / f"{case['id']}.txt").read_text()
     if out != want:
         pytest.fail(f"{label(case)}\n--- expected ---\n{want}--- got ---\n{out}", pytrace=False)

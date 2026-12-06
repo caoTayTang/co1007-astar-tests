@@ -1,4 +1,4 @@
-"""Generate test inputs into tests/taskN/*.in and tests/cases.json.
+"""Generate test inputs into tests/input/taskN/*.txt and tests/cases.json.
 
     python3 gen.py
 
@@ -38,8 +38,9 @@ def matrix(n, M):
 def add(task, kind, desc, text):
     idx = sum(1 for c in cases if c["task"] == task) + 1
     cid = f"t{task}_{idx:03d}"
-    (OUT / f"task{task}").mkdir(parents=True, exist_ok=True)
-    (OUT / f"task{task}" / f"{cid}.in").write_text(text.strip() + "\n")
+    d = OUT / "input" / f"task{task}"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{cid}.txt").write_text(text.strip() + "\n")
     cases.append({"id": cid, "task": task, "kind": kind, "desc": desc})
 
 
