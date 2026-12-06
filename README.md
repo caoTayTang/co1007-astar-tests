@@ -27,7 +27,7 @@ Một vài lệnh hay dùng:
 | Test | Kiểm tra gì | Fail nghĩa là |
 |---|---|---|
 | `test_valid` | Kiểm tra độc lập bằng Python, không dựa vào lời giải nào: đường đi hợp lệ (có cạnh, không vào vật cản, không cắt góc ở Task 4…), g/h/f/pSafe đúng công thức, và **đường phải tối ưu** khi h không đoán quá (so với Dijkstra) | Sai thật |
-| `test_exact` | Output giống từng ký tự với `tests/output/taskN/<id>.txt` (sinh từ một bài đã qua toàn bộ testcase LMS, kể cả test ẩn) | Nếu `test_valid` vẫn qua: thường là khác **tie-break** hoặc khác **quy ước** (xem dưới) |
+| `test_exact` | Output giống từng ký tự với `tests/output/taskN/<id>.txt` (sinh từ một bài đã qua toàn bộ testcase LMS, kể cả test ẩn) | Nếu `test_valid` vẫn qua: khác **quy ước** (xem dưới) |
 
 ## Cấu trúc
 
@@ -64,6 +64,14 @@ Những quy ước sau chưa được xác nhận trên LMS, nên fail ở các 
 
 - start == goal: Task 1–3 và Task 5 trả 1 node; Task 4 trả danh sách rỗng.
 - Tie-break khi f bằng nhau: h nhỏ hơn trước, rồi node vào open set trước.
+
+## Tie-break: kết quả `x` (xfail)
+
+Đề không quy định chọn node nào khi f bằng nhau. 33 case (đánh dấu `"tie_sensitive": true` trong `cases.json`) có nhiều đường rẻ như nhau, nên đường in ra phụ thuộc quy tắc tie-break. Các case này được tìm bằng cách chạy 4 quy tắc khác (id nhỏ trước, vào trước ra trước, vào sau ra trước, h nhỏ rồi vào sau ra trước): output khác nhau thì đánh dấu.
+
+Ở các case này, nếu output khác mẫu **nhưng đường vẫn hợp lệ và tối ưu**, pytest báo `x` (xfail) chứ không báo fail. Ví dụ quy tắc "id nhỏ trước" cho `977 passed, 23 xfailed`. Đường sai thì vẫn fail như thường.
+
+Testcase LMS của môn có thể không có trường hợp hoà như vậy, nên `x` không có nghĩa là bài sẽ sai trên LMS.
 
 ## Cho người bảo trì
 

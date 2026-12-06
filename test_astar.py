@@ -3,7 +3,11 @@
               optimal whenever h never overestimates. Any correct solution passes.
   test_exact  output identical to tests/output/taskN/<id>.txt (a solution that passed
               every LMS CodeRunner test). A failure here with test_valid passing
-              usually means a different tie-break or a different convention.
+              usually means a different convention.
+              Cases marked tie_sensitive in cases.json have several equally cheap
+              paths, and the printed one depends on the tie-break rule, which the
+              assignment does not fix. There a different but valid optimal path is
+              reported as xfail ("x"), not as a failure.
 """
 import functools
 import json
@@ -44,5 +48,13 @@ def test_valid(runner, case):
 def test_exact(runner, case):
     inp, out = run(runner, case["id"], case["task"])
     want = (ROOT / "tests" / "output" / f"task{case['task']}" / f"{case['id']}.txt").read_text()
-    if out != want:
-        pytest.fail(f"{label(case)}\n--- expected ---\n{want}--- got ---\n{out}", pytrace=False)
+    if out == want:
+        return
+    if case.get("tie_sensitive"):
+        try:
+            checks.check(case["task"], inp, out)
+        except AssertionError:
+            pass  # wrong, not just a different tie-break: fall through to fail
+        else:
+            pytest.xfail("tie-break: several equally cheap paths, yours is valid and optimal")
+    pytest.fail(f"{label(case)}\n--- expected ---\n{want}--- got ---\n{out}", pytrace=False)

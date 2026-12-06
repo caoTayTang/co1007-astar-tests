@@ -3,3000 +3,3500 @@
   "id": "t1_001",
   "task": 1,
   "kind": "whitebox",
-  "desc": "single edge"
+  "desc": "single edge",
+  "tie_sensitive": false
  },
  {
   "id": "t1_002",
   "task": 1,
   "kind": "whitebox",
-  "desc": "start == goal"
+  "desc": "start == goal",
+  "tie_sensitive": false
  },
  {
   "id": "t1_003",
   "task": 1,
   "kind": "whitebox",
-  "desc": "goal unreachable (two components)"
+  "desc": "goal unreachable (two components)",
+  "tie_sensitive": false
  },
  {
   "id": "t1_004",
   "task": 1,
   "kind": "whitebox",
-  "desc": "start isolated"
+  "desc": "start isolated",
+  "tie_sensitive": false
  },
  {
   "id": "t1_005",
   "task": 1,
   "kind": "whitebox",
-  "desc": "goal isolated"
+  "desc": "goal isolated",
+  "tie_sensitive": false
  },
  {
   "id": "t1_006",
   "task": 1,
   "kind": "whitebox",
-  "desc": "hub example: congestion avoids hub 1"
+  "desc": "hub example: congestion avoids hub 1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_007",
   "task": 1,
   "kind": "whitebox",
-  "desc": "same raw weight, congestion decides"
+  "desc": "same raw weight, congestion decides",
+  "tie_sensitive": false
  },
  {
   "id": "t1_008",
   "task": 1,
   "kind": "whitebox",
-  "desc": "two paths, exactly equal cost (tie-break)"
+  "desc": "two paths, exactly equal cost (tie-break)",
+  "tie_sensitive": true
  },
  {
   "id": "t1_009",
   "task": 1,
   "kind": "whitebox",
-  "desc": "w_min < 1: h must scale by w_min"
+  "desc": "w_min < 1: h must scale by w_min",
+  "tie_sensitive": false
  },
  {
   "id": "t1_010",
   "task": 1,
   "kind": "whitebox",
-  "desc": "fewest edges is not cheapest"
+  "desc": "fewest edges is not cheapest",
+  "tie_sensitive": false
  },
  {
   "id": "t1_011",
   "task": 1,
   "kind": "whitebox",
-  "desc": "chain over all 100 nodes"
+  "desc": "chain over all 100 nodes",
+  "tie_sensitive": false
  },
  {
   "id": "t1_012",
   "task": 1,
   "kind": "whitebox",
-  "desc": "from node 99 to node 0"
+  "desc": "from node 99 to node 0",
+  "tie_sensitive": false
  },
  {
   "id": "t1_013",
   "task": 1,
   "kind": "whitebox",
-  "desc": "complete graph K8"
+  "desc": "complete graph K8",
+  "tie_sensitive": false
  },
  {
   "id": "t1_014",
   "task": 1,
   "kind": "whitebox",
-  "desc": "star: leaf to leaf through centre"
+  "desc": "star: leaf to leaf through centre",
+  "tie_sensitive": false
  },
  {
   "id": "t1_015",
   "task": 1,
   "kind": "whitebox",
-  "desc": "large weights"
+  "desc": "large weights",
+  "tie_sensitive": false
  },
  {
   "id": "t1_016",
   "task": 1,
   "kind": "whitebox",
-  "desc": "small decimal weights"
+  "desc": "small decimal weights",
+  "tie_sensitive": false
  },
  {
   "id": "t1_017",
   "task": 1,
   "kind": "whitebox",
-  "desc": "big hub with 40 leaves vs detour"
+  "desc": "big hub with 40 leaves vs detour",
+  "tie_sensitive": false
  },
  {
   "id": "t1_018",
   "task": 1,
   "kind": "whitebox",
-  "desc": "10x10 lattice corner to corner"
+  "desc": "10x10 lattice corner to corner",
+  "tie_sensitive": false
  },
  {
   "id": "t1_019",
   "task": 1,
   "kind": "whitebox",
-  "desc": "ladder with many equal-cost paths"
+  "desc": "ladder with many equal-cost paths",
+  "tie_sensitive": true
  },
  {
   "id": "t1_020",
   "task": 1,
   "kind": "whitebox",
-  "desc": "cycle: both directions around"
+  "desc": "cycle: both directions around",
+  "tie_sensitive": false
  },
  {
   "id": "t1_021",
   "task": 1,
   "kind": "random",
-  "desc": "random n=100 p=0.06"
+  "desc": "random n=100 p=0.06",
+  "tie_sensitive": false
  },
  {
   "id": "t1_022",
   "task": 1,
   "kind": "random",
-  "desc": "random n=35 p=0.03"
+  "desc": "random n=35 p=0.03",
+  "tie_sensitive": false
  },
  {
   "id": "t1_023",
   "task": 1,
   "kind": "random",
-  "desc": "random n=2 p=0.4"
+  "desc": "random n=2 p=0.4",
+  "tie_sensitive": false
  },
  {
   "id": "t1_024",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.05"
+  "desc": "random n=8 p=0.05",
+  "tie_sensitive": false
  },
  {
   "id": "t1_025",
   "task": 1,
   "kind": "random",
-  "desc": "random n=20 p=0.4"
+  "desc": "random n=20 p=0.4",
+  "tie_sensitive": false
  },
  {
   "id": "t1_026",
   "task": 1,
   "kind": "random",
-  "desc": "random n=35 p=0.06"
+  "desc": "random n=35 p=0.06",
+  "tie_sensitive": false
  },
  {
   "id": "t1_027",
   "task": 1,
   "kind": "random",
-  "desc": "random n=100 p=0.12"
+  "desc": "random n=100 p=0.12",
+  "tie_sensitive": false
  },
  {
   "id": "t1_028",
   "task": 1,
   "kind": "random",
-  "desc": "random n=75 p=0.03"
+  "desc": "random n=75 p=0.03",
+  "tie_sensitive": false
  },
  {
   "id": "t1_029",
   "task": 1,
   "kind": "random",
-  "desc": "random n=5 p=0.05"
+  "desc": "random n=5 p=0.05",
+  "tie_sensitive": false
  },
  {
   "id": "t1_030",
   "task": 1,
   "kind": "random",
-  "desc": "random n=5 p=0.1"
+  "desc": "random n=5 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_031",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.4"
+  "desc": "random n=8 p=0.4",
+  "tie_sensitive": false
  },
  {
   "id": "t1_032",
   "task": 1,
   "kind": "random",
-  "desc": "random n=12 p=0.05"
+  "desc": "random n=12 p=0.05",
+  "tie_sensitive": false
  },
  {
   "id": "t1_033",
   "task": 1,
   "kind": "random",
-  "desc": "random n=12 p=0.1"
+  "desc": "random n=12 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_034",
   "task": 1,
   "kind": "random",
-  "desc": "random n=50 p=0.06"
+  "desc": "random n=50 p=0.06",
+  "tie_sensitive": false
  },
  {
   "id": "t1_035",
   "task": 1,
   "kind": "random",
-  "desc": "random n=20 p=0.2"
+  "desc": "random n=20 p=0.2",
+  "tie_sensitive": false
  },
  {
   "id": "t1_036",
   "task": 1,
   "kind": "random",
-  "desc": "random n=75 p=0.25"
+  "desc": "random n=75 p=0.25",
+  "tie_sensitive": false
  },
  {
   "id": "t1_037",
   "task": 1,
   "kind": "random",
-  "desc": "random n=12 p=0.2"
+  "desc": "random n=12 p=0.2",
+  "tie_sensitive": false
  },
  {
   "id": "t1_038",
   "task": 1,
   "kind": "random",
-  "desc": "random n=35 p=0.12"
+  "desc": "random n=35 p=0.12",
+  "tie_sensitive": false
  },
  {
   "id": "t1_039",
   "task": 1,
   "kind": "random",
-  "desc": "random n=5 p=0.2"
+  "desc": "random n=5 p=0.2",
+  "tie_sensitive": false
  },
  {
   "id": "t1_040",
   "task": 1,
   "kind": "random",
-  "desc": "random n=2 p=0.1"
+  "desc": "random n=2 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_041",
   "task": 1,
   "kind": "random",
-  "desc": "random n=20 p=0.05"
+  "desc": "random n=20 p=0.05",
+  "tie_sensitive": false
  },
  {
   "id": "t1_042",
   "task": 1,
   "kind": "random",
-  "desc": "random n=35 p=0.06"
+  "desc": "random n=35 p=0.06",
+  "tie_sensitive": false
  },
  {
   "id": "t1_043",
   "task": 1,
   "kind": "random",
-  "desc": "random n=2 p=0.1"
+  "desc": "random n=2 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_044",
   "task": 1,
   "kind": "random",
-  "desc": "random n=20 p=0.2"
+  "desc": "random n=20 p=0.2",
+  "tie_sensitive": false
  },
  {
   "id": "t1_045",
   "task": 1,
   "kind": "random",
-  "desc": "random n=20 p=0.1"
+  "desc": "random n=20 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_046",
   "task": 1,
   "kind": "random",
-  "desc": "random n=35 p=0.03"
+  "desc": "random n=35 p=0.03",
+  "tie_sensitive": false
  },
  {
   "id": "t1_047",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.1"
+  "desc": "random n=8 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_048",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.2"
+  "desc": "random n=8 p=0.2",
+  "tie_sensitive": false
  },
  {
   "id": "t1_049",
   "task": 1,
   "kind": "random",
-  "desc": "random n=75 p=0.12"
+  "desc": "random n=75 p=0.12",
+  "tie_sensitive": false
  },
  {
   "id": "t1_050",
   "task": 1,
   "kind": "random",
-  "desc": "random n=20 p=0.4"
+  "desc": "random n=20 p=0.4",
+  "tie_sensitive": false
  },
  {
   "id": "t1_051",
   "task": 1,
   "kind": "random",
-  "desc": "random n=3 p=0.1"
+  "desc": "random n=3 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_052",
   "task": 1,
   "kind": "random",
-  "desc": "random n=20 p=0.1"
+  "desc": "random n=20 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_053",
   "task": 1,
   "kind": "random",
-  "desc": "random n=5 p=0.8"
+  "desc": "random n=5 p=0.8",
+  "tie_sensitive": false
  },
  {
   "id": "t1_054",
   "task": 1,
   "kind": "random",
-  "desc": "random n=100 p=0.12"
+  "desc": "random n=100 p=0.12",
+  "tie_sensitive": false
  },
  {
   "id": "t1_055",
   "task": 1,
   "kind": "random",
-  "desc": "random n=35 p=0.03"
+  "desc": "random n=35 p=0.03",
+  "tie_sensitive": false
  },
  {
   "id": "t1_056",
   "task": 1,
   "kind": "random",
-  "desc": "random n=75 p=0.25"
+  "desc": "random n=75 p=0.25",
+  "tie_sensitive": false
  },
  {
   "id": "t1_057",
   "task": 1,
   "kind": "random",
-  "desc": "random n=35 p=0.03"
+  "desc": "random n=35 p=0.03",
+  "tie_sensitive": false
  },
  {
   "id": "t1_058",
   "task": 1,
   "kind": "random",
-  "desc": "random n=35 p=0.25"
+  "desc": "random n=35 p=0.25",
+  "tie_sensitive": false
  },
  {
   "id": "t1_059",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.2"
+  "desc": "random n=8 p=0.2",
+  "tie_sensitive": false
  },
  {
   "id": "t1_060",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.05"
+  "desc": "random n=8 p=0.05",
+  "tie_sensitive": false
  },
  {
   "id": "t1_061",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.2"
+  "desc": "random n=8 p=0.2",
+  "tie_sensitive": false
  },
  {
   "id": "t1_062",
   "task": 1,
   "kind": "random",
-  "desc": "random n=50 p=0.03"
+  "desc": "random n=50 p=0.03",
+  "tie_sensitive": false
  },
  {
   "id": "t1_063",
   "task": 1,
   "kind": "random",
-  "desc": "random n=100 p=0.12"
+  "desc": "random n=100 p=0.12",
+  "tie_sensitive": true
  },
  {
   "id": "t1_064",
   "task": 1,
   "kind": "random",
-  "desc": "random n=2 p=0.2"
+  "desc": "random n=2 p=0.2",
+  "tie_sensitive": false
  },
  {
   "id": "t1_065",
   "task": 1,
   "kind": "random",
-  "desc": "random n=2 p=0.8"
+  "desc": "random n=2 p=0.8",
+  "tie_sensitive": false
  },
  {
   "id": "t1_066",
   "task": 1,
   "kind": "random",
-  "desc": "random n=5 p=0.2"
+  "desc": "random n=5 p=0.2",
+  "tie_sensitive": false
  },
  {
   "id": "t1_067",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.4"
+  "desc": "random n=8 p=0.4",
+  "tie_sensitive": false
  },
  {
   "id": "t1_068",
   "task": 1,
   "kind": "random",
-  "desc": "random n=100 p=0.12"
+  "desc": "random n=100 p=0.12",
+  "tie_sensitive": false
  },
  {
   "id": "t1_069",
   "task": 1,
   "kind": "random",
-  "desc": "random n=50 p=0.06"
+  "desc": "random n=50 p=0.06",
+  "tie_sensitive": false
  },
  {
   "id": "t1_070",
   "task": 1,
   "kind": "random",
-  "desc": "random n=2 p=0.1"
+  "desc": "random n=2 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_071",
   "task": 1,
   "kind": "random",
-  "desc": "random n=35 p=0.12"
+  "desc": "random n=35 p=0.12",
+  "tie_sensitive": false
  },
  {
   "id": "t1_072",
   "task": 1,
   "kind": "random",
-  "desc": "random n=100 p=0.12"
+  "desc": "random n=100 p=0.12",
+  "tie_sensitive": false
  },
  {
   "id": "t1_073",
   "task": 1,
   "kind": "random",
-  "desc": "random n=75 p=0.06"
+  "desc": "random n=75 p=0.06",
+  "tie_sensitive": false
  },
  {
   "id": "t1_074",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.4"
+  "desc": "random n=8 p=0.4",
+  "tie_sensitive": false
  },
  {
   "id": "t1_075",
   "task": 1,
   "kind": "random",
-  "desc": "random n=2 p=0.05"
+  "desc": "random n=2 p=0.05",
+  "tie_sensitive": false
  },
  {
   "id": "t1_076",
   "task": 1,
   "kind": "random",
-  "desc": "random n=2 p=0.2"
+  "desc": "random n=2 p=0.2",
+  "tie_sensitive": false
  },
  {
   "id": "t1_077",
   "task": 1,
   "kind": "random",
-  "desc": "random n=3 p=0.2"
+  "desc": "random n=3 p=0.2",
+  "tie_sensitive": false
  },
  {
   "id": "t1_078",
   "task": 1,
   "kind": "random",
-  "desc": "random n=5 p=0.4"
+  "desc": "random n=5 p=0.4",
+  "tie_sensitive": false
  },
  {
   "id": "t1_079",
   "task": 1,
   "kind": "random",
-  "desc": "random n=5 p=0.4"
+  "desc": "random n=5 p=0.4",
+  "tie_sensitive": false
  },
  {
   "id": "t1_080",
   "task": 1,
   "kind": "random",
-  "desc": "random n=35 p=0.12"
+  "desc": "random n=35 p=0.12",
+  "tie_sensitive": false
  },
  {
   "id": "t1_081",
   "task": 1,
   "kind": "random",
-  "desc": "random n=3 p=0.1"
+  "desc": "random n=3 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_082",
   "task": 1,
   "kind": "random",
-  "desc": "random n=75 p=0.12"
+  "desc": "random n=75 p=0.12",
+  "tie_sensitive": false
  },
  {
   "id": "t1_083",
   "task": 1,
   "kind": "random",
-  "desc": "random n=100 p=0.25"
+  "desc": "random n=100 p=0.25",
+  "tie_sensitive": false
  },
  {
   "id": "t1_084",
   "task": 1,
   "kind": "random",
-  "desc": "random n=50 p=0.06"
+  "desc": "random n=50 p=0.06",
+  "tie_sensitive": false
  },
  {
   "id": "t1_085",
   "task": 1,
   "kind": "random",
-  "desc": "random n=2 p=0.1"
+  "desc": "random n=2 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_086",
   "task": 1,
   "kind": "random",
-  "desc": "random n=12 p=0.4"
+  "desc": "random n=12 p=0.4",
+  "tie_sensitive": false
  },
  {
   "id": "t1_087",
   "task": 1,
   "kind": "random",
-  "desc": "random n=20 p=0.4"
+  "desc": "random n=20 p=0.4",
+  "tie_sensitive": false
  },
  {
   "id": "t1_088",
   "task": 1,
   "kind": "random",
-  "desc": "random n=2 p=0.2"
+  "desc": "random n=2 p=0.2",
+  "tie_sensitive": false
  },
  {
   "id": "t1_089",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.8"
+  "desc": "random n=8 p=0.8",
+  "tie_sensitive": false
  },
  {
   "id": "t1_090",
   "task": 1,
   "kind": "random",
-  "desc": "random n=2 p=0.4"
+  "desc": "random n=2 p=0.4",
+  "tie_sensitive": false
  },
  {
   "id": "t1_091",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.1"
+  "desc": "random n=8 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_092",
   "task": 1,
   "kind": "random",
-  "desc": "random n=3 p=0.1"
+  "desc": "random n=3 p=0.1",
+  "tie_sensitive": false
  },
  {
   "id": "t1_093",
   "task": 1,
   "kind": "random",
-  "desc": "random n=75 p=0.12"
+  "desc": "random n=75 p=0.12",
+  "tie_sensitive": false
  },
  {
   "id": "t1_094",
   "task": 1,
   "kind": "random",
-  "desc": "random n=35 p=0.03"
+  "desc": "random n=35 p=0.03",
+  "tie_sensitive": false
  },
  {
   "id": "t1_095",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.8"
+  "desc": "random n=8 p=0.8",
+  "tie_sensitive": false
  },
  {
   "id": "t1_096",
   "task": 1,
   "kind": "random",
-  "desc": "random n=8 p=0.05"
+  "desc": "random n=8 p=0.05",
+  "tie_sensitive": false
  },
  {
   "id": "t1_097",
   "task": 1,
   "kind": "random",
-  "desc": "random n=75 p=0.06"
+  "desc": "random n=75 p=0.06",
+  "tie_sensitive": false
  },
  {
   "id": "t1_098",
   "task": 1,
   "kind": "random",
-  "desc": "random n=35 p=0.03"
+  "desc": "random n=35 p=0.03",
+  "tie_sensitive": false
  },
  {
   "id": "t1_099",
   "task": 1,
   "kind": "random",
-  "desc": "random n=50 p=0.06"
+  "desc": "random n=50 p=0.06",
+  "tie_sensitive": false
  },
  {
   "id": "t1_100",
   "task": 1,
   "kind": "random",
-  "desc": "random n=2 p=0.4"
+  "desc": "random n=2 p=0.4",
+  "tie_sensitive": false
  },
  {
   "id": "t2_001",
   "task": 2,
   "kind": "whitebox",
-  "desc": "depth example: diving route loses, mode 1"
+  "desc": "depth example: diving route loses, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_002",
   "task": 2,
   "kind": "whitebox",
-  "desc": "depth example: diving route loses, mode 2"
+  "desc": "depth example: diving route loses, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_003",
   "task": 2,
   "kind": "whitebox",
-  "desc": "depth example: diving route loses, mode 3"
+  "desc": "depth example: diving route loses, mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_004",
   "task": 2,
   "kind": "whitebox",
-  "desc": "dz=50 must give factor 1.5 (no integer division), mode 1"
+  "desc": "dz=50 must give factor 1.5 (no integer division), mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_005",
   "task": 2,
   "kind": "whitebox",
-  "desc": "dz=50 must give factor 1.5 (no integer division), mode 2"
+  "desc": "dz=50 must give factor 1.5 (no integer division), mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_006",
   "task": 2,
   "kind": "whitebox",
-  "desc": "dz=50 must give factor 1.5 (no integer division), mode 3"
+  "desc": "dz=50 must give factor 1.5 (no integer division), mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_007",
   "task": 2,
   "kind": "whitebox",
-  "desc": "same depth everywhere: pure weights, mode 1"
+  "desc": "same depth everywhere: pure weights, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_008",
   "task": 2,
   "kind": "whitebox",
-  "desc": "same depth everywhere: pure weights, mode 2"
+  "desc": "same depth everywhere: pure weights, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_009",
   "task": 2,
   "kind": "whitebox",
-  "desc": "same depth everywhere: pure weights, mode 3"
+  "desc": "same depth everywhere: pure weights, mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_010",
   "task": 2,
   "kind": "whitebox",
-  "desc": "start == goal, mode 1"
+  "desc": "start == goal, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_011",
   "task": 2,
   "kind": "whitebox",
-  "desc": "start == goal, mode 2"
+  "desc": "start == goal, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_012",
   "task": 2,
   "kind": "whitebox",
-  "desc": "start == goal, mode 3"
+  "desc": "start == goal, mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_013",
   "task": 2,
   "kind": "whitebox",
-  "desc": "goal unreachable, mode 1"
+  "desc": "goal unreachable, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_014",
   "task": 2,
   "kind": "whitebox",
-  "desc": "goal unreachable, mode 2"
+  "desc": "goal unreachable, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_015",
   "task": 2,
   "kind": "whitebox",
-  "desc": "goal unreachable, mode 3"
+  "desc": "goal unreachable, mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_016",
   "task": 2,
   "kind": "whitebox",
-  "desc": "up and down cost the same, mode 1"
+  "desc": "up and down cost the same, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_017",
   "task": 2,
   "kind": "whitebox",
-  "desc": "up and down cost the same, mode 2"
+  "desc": "up and down cost the same, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_018",
   "task": 2,
   "kind": "whitebox",
-  "desc": "up and down cost the same, mode 3"
+  "desc": "up and down cost the same, mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_019",
   "task": 2,
   "kind": "whitebox",
-  "desc": "deep station only bridge, mode 1"
+  "desc": "deep station only bridge, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_020",
   "task": 2,
   "kind": "whitebox",
-  "desc": "deep station only bridge, mode 2"
+  "desc": "deep station only bridge, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_021",
   "task": 2,
   "kind": "whitebox",
-  "desc": "deep station only bridge, mode 3"
+  "desc": "deep station only bridge, mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_022",
   "task": 2,
   "kind": "whitebox",
-  "desc": "two equal routes (tie-break), mode 1"
+  "desc": "two equal routes (tie-break), mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_023",
   "task": 2,
   "kind": "whitebox",
-  "desc": "two equal routes (tie-break), mode 2"
+  "desc": "two equal routes (tie-break), mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_024",
   "task": 2,
   "kind": "whitebox",
-  "desc": "two equal routes (tie-break), mode 3"
+  "desc": "two equal routes (tie-break), mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_025",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 free w mode 2"
+  "desc": "random n=100 free w mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_026",
   "task": 2,
   "kind": "random",
-  "desc": "random n=20 w>=dist mode 3"
+  "desc": "random n=20 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_027",
   "task": 2,
   "kind": "random",
-  "desc": "random n=10 free w mode 2"
+  "desc": "random n=10 free w mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_028",
   "task": 2,
   "kind": "random",
-  "desc": "random n=40 w>=dist mode 1"
+  "desc": "random n=40 w>=dist mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_029",
   "task": 2,
   "kind": "random",
-  "desc": "random n=40 w>=dist mode 1"
+  "desc": "random n=40 w>=dist mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_030",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 w>=dist mode 3"
+  "desc": "random n=6 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_031",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 free w mode 2"
+  "desc": "random n=6 free w mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_032",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 w>=dist mode 2"
+  "desc": "random n=3 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_033",
   "task": 2,
   "kind": "random",
-  "desc": "random n=20 free w mode 1"
+  "desc": "random n=20 free w mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_034",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 w>=dist mode 2"
+  "desc": "random n=6 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_035",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 free w mode 3"
+  "desc": "random n=100 free w mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_036",
   "task": 2,
   "kind": "random",
-  "desc": "random n=40 w>=dist mode 2"
+  "desc": "random n=40 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_037",
   "task": 2,
   "kind": "random",
-  "desc": "random n=10 w>=dist mode 2"
+  "desc": "random n=10 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_038",
   "task": 2,
   "kind": "random",
-  "desc": "random n=40 w>=dist mode 2"
+  "desc": "random n=40 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_039",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 free w mode 2"
+  "desc": "random n=6 free w mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_040",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 w>=dist mode 2"
+  "desc": "random n=100 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_041",
   "task": 2,
   "kind": "random",
-  "desc": "random n=10 w>=dist mode 3"
+  "desc": "random n=10 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_042",
   "task": 2,
   "kind": "random",
-  "desc": "random n=40 w>=dist mode 2"
+  "desc": "random n=40 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_043",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 w>=dist mode 2"
+  "desc": "random n=6 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_044",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 w>=dist mode 3"
+  "desc": "random n=6 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_045",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 w>=dist mode 2"
+  "desc": "random n=100 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_046",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 free w mode 2"
+  "desc": "random n=3 free w mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_047",
   "task": 2,
   "kind": "random",
-  "desc": "random n=20 free w mode 3"
+  "desc": "random n=20 free w mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_048",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 w>=dist mode 1"
+  "desc": "random n=100 w>=dist mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_049",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 free w mode 3"
+  "desc": "random n=6 free w mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_050",
   "task": 2,
   "kind": "random",
-  "desc": "random n=40 w>=dist mode 1"
+  "desc": "random n=40 w>=dist mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_051",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 free w mode 2"
+  "desc": "random n=3 free w mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_052",
   "task": 2,
   "kind": "random",
-  "desc": "random n=60 w>=dist mode 2"
+  "desc": "random n=60 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_053",
   "task": 2,
   "kind": "random",
-  "desc": "random n=60 free w mode 3"
+  "desc": "random n=60 free w mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_054",
   "task": 2,
   "kind": "random",
-  "desc": "random n=40 w>=dist mode 2"
+  "desc": "random n=40 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_055",
   "task": 2,
   "kind": "random",
-  "desc": "random n=10 free w mode 1"
+  "desc": "random n=10 free w mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_056",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 w>=dist mode 3"
+  "desc": "random n=100 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_057",
   "task": 2,
   "kind": "random",
-  "desc": "random n=20 w>=dist mode 2"
+  "desc": "random n=20 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_058",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 free w mode 3"
+  "desc": "random n=6 free w mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_059",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 w>=dist mode 3"
+  "desc": "random n=6 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_060",
   "task": 2,
   "kind": "random",
-  "desc": "random n=10 w>=dist mode 1"
+  "desc": "random n=10 w>=dist mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_061",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 w>=dist mode 2"
+  "desc": "random n=3 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_062",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 w>=dist mode 3"
+  "desc": "random n=100 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_063",
   "task": 2,
   "kind": "random",
-  "desc": "random n=10 w>=dist mode 1"
+  "desc": "random n=10 w>=dist mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_064",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 free w mode 2"
+  "desc": "random n=3 free w mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_065",
   "task": 2,
   "kind": "random",
-  "desc": "random n=20 w>=dist mode 3"
+  "desc": "random n=20 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_066",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 free w mode 1"
+  "desc": "random n=6 free w mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_067",
   "task": 2,
   "kind": "random",
-  "desc": "random n=20 w>=dist mode 1"
+  "desc": "random n=20 w>=dist mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_068",
   "task": 2,
   "kind": "random",
-  "desc": "random n=20 w>=dist mode 2"
+  "desc": "random n=20 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_069",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 w>=dist mode 3"
+  "desc": "random n=3 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_070",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 w>=dist mode 3"
+  "desc": "random n=3 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_071",
   "task": 2,
   "kind": "random",
-  "desc": "random n=60 w>=dist mode 3"
+  "desc": "random n=60 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_072",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 w>=dist mode 3"
+  "desc": "random n=100 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_073",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 w>=dist mode 2"
+  "desc": "random n=3 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_074",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 free w mode 2"
+  "desc": "random n=100 free w mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_075",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 w>=dist mode 3"
+  "desc": "random n=6 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_076",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 free w mode 2"
+  "desc": "random n=3 free w mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_077",
   "task": 2,
   "kind": "random",
-  "desc": "random n=20 free w mode 1"
+  "desc": "random n=20 free w mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_078",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 free w mode 3"
+  "desc": "random n=100 free w mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_079",
   "task": 2,
   "kind": "random",
-  "desc": "random n=60 w>=dist mode 3"
+  "desc": "random n=60 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_080",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 free w mode 3"
+  "desc": "random n=100 free w mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_081",
   "task": 2,
   "kind": "random",
-  "desc": "random n=60 w>=dist mode 3"
+  "desc": "random n=60 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_082",
   "task": 2,
   "kind": "random",
-  "desc": "random n=10 free w mode 2"
+  "desc": "random n=10 free w mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_083",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 w>=dist mode 3"
+  "desc": "random n=100 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_084",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 free w mode 3"
+  "desc": "random n=3 free w mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_085",
   "task": 2,
   "kind": "random",
-  "desc": "random n=20 w>=dist mode 2"
+  "desc": "random n=20 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_086",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 free w mode 1"
+  "desc": "random n=6 free w mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_087",
   "task": 2,
   "kind": "random",
-  "desc": "random n=60 w>=dist mode 1"
+  "desc": "random n=60 w>=dist mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_088",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 free w mode 1"
+  "desc": "random n=3 free w mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_089",
   "task": 2,
   "kind": "random",
-  "desc": "random n=60 w>=dist mode 3"
+  "desc": "random n=60 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_090",
   "task": 2,
   "kind": "random",
-  "desc": "random n=10 w>=dist mode 1"
+  "desc": "random n=10 w>=dist mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_091",
   "task": 2,
   "kind": "random",
-  "desc": "random n=10 w>=dist mode 3"
+  "desc": "random n=10 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_092",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 free w mode 3"
+  "desc": "random n=3 free w mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_093",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 w>=dist mode 3"
+  "desc": "random n=3 w>=dist mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_094",
   "task": 2,
   "kind": "random",
-  "desc": "random n=20 free w mode 1"
+  "desc": "random n=20 free w mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_095",
   "task": 2,
   "kind": "random",
-  "desc": "random n=40 w>=dist mode 1"
+  "desc": "random n=40 w>=dist mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_096",
   "task": 2,
   "kind": "random",
-  "desc": "random n=6 w>=dist mode 2"
+  "desc": "random n=6 w>=dist mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t2_097",
   "task": 2,
   "kind": "random",
-  "desc": "random n=10 w>=dist mode 1"
+  "desc": "random n=10 w>=dist mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_098",
   "task": 2,
   "kind": "random",
-  "desc": "random n=3 free w mode 1"
+  "desc": "random n=3 free w mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t2_099",
   "task": 2,
   "kind": "random",
-  "desc": "random n=100 free w mode 3"
+  "desc": "random n=100 free w mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t2_100",
   "task": 2,
   "kind": "random",
-  "desc": "random n=20 free w mode 2"
+  "desc": "random n=20 free w mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_001",
   "task": 3,
   "kind": "whitebox",
-  "desc": "risky vs safe, lambda 0 (crossover at 10)"
+  "desc": "risky vs safe, lambda 0 (crossover at 10)",
+  "tie_sensitive": false
  },
  {
   "id": "t3_002",
   "task": 3,
   "kind": "whitebox",
-  "desc": "risky vs safe, lambda 1 (crossover at 10)"
+  "desc": "risky vs safe, lambda 1 (crossover at 10)",
+  "tie_sensitive": false
  },
  {
   "id": "t3_003",
   "task": 3,
   "kind": "whitebox",
-  "desc": "risky vs safe, lambda 9.9 (crossover at 10)"
+  "desc": "risky vs safe, lambda 9.9 (crossover at 10)",
+  "tie_sensitive": false
  },
  {
   "id": "t3_004",
   "task": 3,
   "kind": "whitebox",
-  "desc": "risky vs safe, lambda 10 (crossover at 10)"
+  "desc": "risky vs safe, lambda 10 (crossover at 10)",
+  "tie_sensitive": false
  },
  {
   "id": "t3_005",
   "task": 3,
   "kind": "whitebox",
-  "desc": "risky vs safe, lambda 10.1 (crossover at 10)"
+  "desc": "risky vs safe, lambda 10.1 (crossover at 10)",
+  "tie_sensitive": false
  },
  {
   "id": "t3_006",
   "task": 3,
   "kind": "whitebox",
-  "desc": "risky vs safe, lambda 20 (crossover at 10)"
+  "desc": "risky vs safe, lambda 20 (crossover at 10)",
+  "tie_sensitive": false
  },
  {
   "id": "t3_007",
   "task": 3,
   "kind": "whitebox",
-  "desc": "risky vs safe, lambda 100 (crossover at 10)"
+  "desc": "risky vs safe, lambda 100 (crossover at 10)",
+  "tie_sensitive": false
  },
  {
   "id": "t3_008",
   "task": 3,
   "kind": "whitebox",
-  "desc": "risky vs safe, lambda 1, mode 1"
+  "desc": "risky vs safe, lambda 1, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_009",
   "task": 3,
   "kind": "whitebox",
-  "desc": "risky vs safe, lambda 20, mode 1"
+  "desc": "risky vs safe, lambda 20, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_010",
   "task": 3,
   "kind": "whitebox",
-  "desc": "risky vs safe, lambda 1, mode 3"
+  "desc": "risky vs safe, lambda 1, mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_011",
   "task": 3,
   "kind": "whitebox",
-  "desc": "risky vs safe, lambda 20, mode 3"
+  "desc": "risky vs safe, lambda 20, mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_012",
   "task": 3,
   "kind": "whitebox",
-  "desc": "all risks zero: pure distance"
+  "desc": "all risks zero: pure distance",
+  "tie_sensitive": false
  },
  {
   "id": "t3_013",
   "task": 3,
   "kind": "whitebox",
-  "desc": "edge with risk 1 (pSafe 0), small lambda"
+  "desc": "edge with risk 1 (pSafe 0), small lambda",
+  "tie_sensitive": false
  },
  {
   "id": "t3_014",
   "task": 3,
   "kind": "whitebox",
-  "desc": "edge with risk 1 (pSafe 0), large lambda"
+  "desc": "edge with risk 1 (pSafe 0), large lambda",
+  "tie_sensitive": false
  },
  {
   "id": "t3_015",
   "task": 3,
   "kind": "whitebox",
-  "desc": "start == goal"
+  "desc": "start == goal",
+  "tie_sensitive": false
  },
  {
   "id": "t3_016",
   "task": 3,
   "kind": "whitebox",
-  "desc": "goal unreachable"
+  "desc": "goal unreachable",
+  "tie_sensitive": false
  },
  {
   "id": "t3_017",
   "task": 3,
   "kind": "whitebox",
-  "desc": "single edge"
+  "desc": "single edge",
+  "tie_sensitive": false
  },
  {
   "id": "t3_018",
   "task": 3,
   "kind": "whitebox",
-  "desc": "chain of 10: pSafe product"
+  "desc": "chain of 10: pSafe product",
+  "tie_sensitive": false
  },
  {
   "id": "t3_019",
   "task": 3,
   "kind": "whitebox",
-  "desc": "lambda 0.5 (decimal)"
+  "desc": "lambda 0.5 (decimal)",
+  "tie_sensitive": false
  },
  {
   "id": "t3_020",
   "task": 3,
   "kind": "whitebox",
-  "desc": "three routes, lambda 0"
+  "desc": "three routes, lambda 0",
+  "tie_sensitive": false
  },
  {
   "id": "t3_021",
   "task": 3,
   "kind": "whitebox",
-  "desc": "three routes, lambda 5"
+  "desc": "three routes, lambda 5",
+  "tie_sensitive": false
  },
  {
   "id": "t3_022",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 free d lambda 20 mode 1"
+  "desc": "random n=3 free d lambda 20 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_023",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 d>=dist lambda 0 mode 2"
+  "desc": "random n=3 d>=dist lambda 0 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_024",
   "task": 3,
   "kind": "random",
-  "desc": "random n=60 d>=dist lambda 50 mode 1"
+  "desc": "random n=60 d>=dist lambda 50 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_025",
   "task": 3,
   "kind": "random",
-  "desc": "random n=100 free d lambda 2 mode 2"
+  "desc": "random n=100 free d lambda 2 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_026",
   "task": 3,
   "kind": "random",
-  "desc": "random n=60 d>=dist lambda 1 mode 1"
+  "desc": "random n=60 d>=dist lambda 1 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_027",
   "task": 3,
   "kind": "random",
-  "desc": "random n=60 free d lambda 100 mode 1"
+  "desc": "random n=60 free d lambda 100 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_028",
   "task": 3,
   "kind": "random",
-  "desc": "random n=40 free d lambda 0 mode 3"
+  "desc": "random n=40 free d lambda 0 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_029",
   "task": 3,
   "kind": "random",
-  "desc": "random n=6 free d lambda 1 mode 3"
+  "desc": "random n=6 free d lambda 1 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_030",
   "task": 3,
   "kind": "random",
-  "desc": "random n=60 d>=dist lambda 10 mode 3"
+  "desc": "random n=60 d>=dist lambda 10 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_031",
   "task": 3,
   "kind": "random",
-  "desc": "random n=60 d>=dist lambda 2 mode 2"
+  "desc": "random n=60 d>=dist lambda 2 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_032",
   "task": 3,
   "kind": "random",
-  "desc": "random n=40 free d lambda 2 mode 1"
+  "desc": "random n=40 free d lambda 2 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_033",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 d>=dist lambda 5 mode 2"
+  "desc": "random n=3 d>=dist lambda 5 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_034",
   "task": 3,
   "kind": "random",
-  "desc": "random n=40 d>=dist lambda 100 mode 3"
+  "desc": "random n=40 d>=dist lambda 100 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_035",
   "task": 3,
   "kind": "random",
-  "desc": "random n=40 d>=dist lambda 0.5 mode 3"
+  "desc": "random n=40 d>=dist lambda 0.5 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_036",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 d>=dist lambda 50 mode 3"
+  "desc": "random n=3 d>=dist lambda 50 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_037",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 free d lambda 10 mode 2"
+  "desc": "random n=3 free d lambda 10 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_038",
   "task": 3,
   "kind": "random",
-  "desc": "random n=60 d>=dist lambda 0 mode 3"
+  "desc": "random n=60 d>=dist lambda 0 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_039",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 d>=dist lambda 50 mode 3"
+  "desc": "random n=3 d>=dist lambda 50 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_040",
   "task": 3,
   "kind": "random",
-  "desc": "random n=10 d>=dist lambda 2 mode 3"
+  "desc": "random n=10 d>=dist lambda 2 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_041",
   "task": 3,
   "kind": "random",
-  "desc": "random n=20 free d lambda 100 mode 2"
+  "desc": "random n=20 free d lambda 100 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_042",
   "task": 3,
   "kind": "random",
-  "desc": "random n=6 d>=dist lambda 50 mode 1"
+  "desc": "random n=6 d>=dist lambda 50 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_043",
   "task": 3,
   "kind": "random",
-  "desc": "random n=6 d>=dist lambda 5 mode 1"
+  "desc": "random n=6 d>=dist lambda 5 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_044",
   "task": 3,
   "kind": "random",
-  "desc": "random n=20 free d lambda 20 mode 1"
+  "desc": "random n=20 free d lambda 20 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_045",
   "task": 3,
   "kind": "random",
-  "desc": "random n=20 free d lambda 100 mode 2"
+  "desc": "random n=20 free d lambda 100 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_046",
   "task": 3,
   "kind": "random",
-  "desc": "random n=6 free d lambda 10 mode 2"
+  "desc": "random n=6 free d lambda 10 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_047",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 free d lambda 0 mode 2"
+  "desc": "random n=3 free d lambda 0 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_048",
   "task": 3,
   "kind": "random",
-  "desc": "random n=40 d>=dist lambda 0.5 mode 3"
+  "desc": "random n=40 d>=dist lambda 0.5 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_049",
   "task": 3,
   "kind": "random",
-  "desc": "random n=100 d>=dist lambda 100 mode 3"
+  "desc": "random n=100 d>=dist lambda 100 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_050",
   "task": 3,
   "kind": "random",
-  "desc": "random n=100 d>=dist lambda 20 mode 1"
+  "desc": "random n=100 d>=dist lambda 20 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_051",
   "task": 3,
   "kind": "random",
-  "desc": "random n=10 d>=dist lambda 50 mode 3"
+  "desc": "random n=10 d>=dist lambda 50 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_052",
   "task": 3,
   "kind": "random",
-  "desc": "random n=60 free d lambda 0 mode 2"
+  "desc": "random n=60 free d lambda 0 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_053",
   "task": 3,
   "kind": "random",
-  "desc": "random n=60 free d lambda 1 mode 1"
+  "desc": "random n=60 free d lambda 1 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_054",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 d>=dist lambda 1 mode 2"
+  "desc": "random n=3 d>=dist lambda 1 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_055",
   "task": 3,
   "kind": "random",
-  "desc": "random n=100 free d lambda 20 mode 1"
+  "desc": "random n=100 free d lambda 20 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_056",
   "task": 3,
   "kind": "random",
-  "desc": "random n=60 d>=dist lambda 50 mode 2"
+  "desc": "random n=60 d>=dist lambda 50 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_057",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 d>=dist lambda 10 mode 3"
+  "desc": "random n=3 d>=dist lambda 10 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_058",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 d>=dist lambda 2 mode 1"
+  "desc": "random n=3 d>=dist lambda 2 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_059",
   "task": 3,
   "kind": "random",
-  "desc": "random n=6 d>=dist lambda 100 mode 1"
+  "desc": "random n=6 d>=dist lambda 100 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_060",
   "task": 3,
   "kind": "random",
-  "desc": "random n=6 d>=dist lambda 5 mode 2"
+  "desc": "random n=6 d>=dist lambda 5 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_061",
   "task": 3,
   "kind": "random",
-  "desc": "random n=20 d>=dist lambda 100 mode 2"
+  "desc": "random n=20 d>=dist lambda 100 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_062",
   "task": 3,
   "kind": "random",
-  "desc": "random n=100 free d lambda 20 mode 1"
+  "desc": "random n=100 free d lambda 20 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_063",
   "task": 3,
   "kind": "random",
-  "desc": "random n=60 d>=dist lambda 50 mode 2"
+  "desc": "random n=60 d>=dist lambda 50 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_064",
   "task": 3,
   "kind": "random",
-  "desc": "random n=40 d>=dist lambda 20 mode 1"
+  "desc": "random n=40 d>=dist lambda 20 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_065",
   "task": 3,
   "kind": "random",
-  "desc": "random n=20 free d lambda 5 mode 1"
+  "desc": "random n=20 free d lambda 5 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_066",
   "task": 3,
   "kind": "random",
-  "desc": "random n=6 d>=dist lambda 0.5 mode 2"
+  "desc": "random n=6 d>=dist lambda 0.5 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_067",
   "task": 3,
   "kind": "random",
-  "desc": "random n=10 d>=dist lambda 0 mode 2"
+  "desc": "random n=10 d>=dist lambda 0 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_068",
   "task": 3,
   "kind": "random",
-  "desc": "random n=60 d>=dist lambda 2 mode 2"
+  "desc": "random n=60 d>=dist lambda 2 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_069",
   "task": 3,
   "kind": "random",
-  "desc": "random n=100 d>=dist lambda 0 mode 2"
+  "desc": "random n=100 d>=dist lambda 0 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_070",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 free d lambda 50 mode 1"
+  "desc": "random n=3 free d lambda 50 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_071",
   "task": 3,
   "kind": "random",
-  "desc": "random n=60 d>=dist lambda 100 mode 2"
+  "desc": "random n=60 d>=dist lambda 100 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_072",
   "task": 3,
   "kind": "random",
-  "desc": "random n=20 d>=dist lambda 0 mode 3"
+  "desc": "random n=20 d>=dist lambda 0 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_073",
   "task": 3,
   "kind": "random",
-  "desc": "random n=100 d>=dist lambda 50 mode 1"
+  "desc": "random n=100 d>=dist lambda 50 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_074",
   "task": 3,
   "kind": "random",
-  "desc": "random n=10 d>=dist lambda 1 mode 2"
+  "desc": "random n=10 d>=dist lambda 1 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_075",
   "task": 3,
   "kind": "random",
-  "desc": "random n=100 free d lambda 2 mode 3"
+  "desc": "random n=100 free d lambda 2 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_076",
   "task": 3,
   "kind": "random",
-  "desc": "random n=6 d>=dist lambda 5 mode 1"
+  "desc": "random n=6 d>=dist lambda 5 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_077",
   "task": 3,
   "kind": "random",
-  "desc": "random n=20 free d lambda 100 mode 2"
+  "desc": "random n=20 free d lambda 100 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_078",
   "task": 3,
   "kind": "random",
-  "desc": "random n=20 d>=dist lambda 1 mode 2"
+  "desc": "random n=20 d>=dist lambda 1 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_079",
   "task": 3,
   "kind": "random",
-  "desc": "random n=100 d>=dist lambda 0 mode 3"
+  "desc": "random n=100 d>=dist lambda 0 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_080",
   "task": 3,
   "kind": "random",
-  "desc": "random n=40 d>=dist lambda 1 mode 1"
+  "desc": "random n=40 d>=dist lambda 1 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_081",
   "task": 3,
   "kind": "random",
-  "desc": "random n=20 d>=dist lambda 20 mode 1"
+  "desc": "random n=20 d>=dist lambda 20 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_082",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 d>=dist lambda 1 mode 2"
+  "desc": "random n=3 d>=dist lambda 1 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_083",
   "task": 3,
   "kind": "random",
-  "desc": "random n=10 d>=dist lambda 1 mode 2"
+  "desc": "random n=10 d>=dist lambda 1 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_084",
   "task": 3,
   "kind": "random",
-  "desc": "random n=10 d>=dist lambda 0 mode 1"
+  "desc": "random n=10 d>=dist lambda 0 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_085",
   "task": 3,
   "kind": "random",
-  "desc": "random n=6 d>=dist lambda 5 mode 3"
+  "desc": "random n=6 d>=dist lambda 5 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_086",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 free d lambda 20 mode 3"
+  "desc": "random n=3 free d lambda 20 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_087",
   "task": 3,
   "kind": "random",
-  "desc": "random n=6 free d lambda 20 mode 2"
+  "desc": "random n=6 free d lambda 20 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_088",
   "task": 3,
   "kind": "random",
-  "desc": "random n=10 d>=dist lambda 0.5 mode 3"
+  "desc": "random n=10 d>=dist lambda 0.5 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_089",
   "task": 3,
   "kind": "random",
-  "desc": "random n=20 free d lambda 1 mode 3"
+  "desc": "random n=20 free d lambda 1 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_090",
   "task": 3,
   "kind": "random",
-  "desc": "random n=20 d>=dist lambda 0.5 mode 2"
+  "desc": "random n=20 d>=dist lambda 0.5 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_091",
   "task": 3,
   "kind": "random",
-  "desc": "random n=100 d>=dist lambda 2 mode 3"
+  "desc": "random n=100 d>=dist lambda 2 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_092",
   "task": 3,
   "kind": "random",
-  "desc": "random n=40 d>=dist lambda 20 mode 3"
+  "desc": "random n=40 d>=dist lambda 20 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_093",
   "task": 3,
   "kind": "random",
-  "desc": "random n=3 d>=dist lambda 2 mode 2"
+  "desc": "random n=3 d>=dist lambda 2 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t3_094",
   "task": 3,
   "kind": "random",
-  "desc": "random n=10 free d lambda 5 mode 3"
+  "desc": "random n=10 free d lambda 5 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_095",
   "task": 3,
   "kind": "random",
-  "desc": "random n=100 d>=dist lambda 100 mode 3"
+  "desc": "random n=100 d>=dist lambda 100 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_096",
   "task": 3,
   "kind": "random",
-  "desc": "random n=40 free d lambda 50 mode 1"
+  "desc": "random n=40 free d lambda 50 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_097",
   "task": 3,
   "kind": "random",
-  "desc": "random n=10 d>=dist lambda 0 mode 1"
+  "desc": "random n=10 d>=dist lambda 0 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_098",
   "task": 3,
   "kind": "random",
-  "desc": "random n=20 d>=dist lambda 50 mode 1"
+  "desc": "random n=20 d>=dist lambda 50 mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t3_099",
   "task": 3,
   "kind": "random",
-  "desc": "random n=100 free d lambda 50 mode 3"
+  "desc": "random n=100 free d lambda 50 mode 3",
+  "tie_sensitive": false
  },
  {
   "id": "t3_100",
   "task": 3,
   "kind": "random",
-  "desc": "random n=6 d>=dist lambda 1 mode 2"
+  "desc": "random n=6 d>=dist lambda 1 mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_001",
   "task": 4,
   "kind": "whitebox",
-  "desc": "start == goal, mode 1"
+  "desc": "start == goal, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_002",
   "task": 4,
   "kind": "whitebox",
-  "desc": "one step right, mode 1"
+  "desc": "one step right, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_003",
   "task": 4,
   "kind": "whitebox",
-  "desc": "1x6 row, mode 2"
+  "desc": "1x6 row, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_004",
   "task": 4,
   "kind": "whitebox",
-  "desc": "6x1 column, mode 2"
+  "desc": "6x1 column, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_005",
   "task": 4,
   "kind": "whitebox",
-  "desc": "report example 4x4, mode 1"
+  "desc": "report example 4x4, mode 1",
+  "tie_sensitive": true
  },
  {
   "id": "t4_006",
   "task": 4,
   "kind": "whitebox",
-  "desc": "report example 4x4, mode 2"
+  "desc": "report example 4x4, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t4_007",
   "task": 4,
   "kind": "whitebox",
-  "desc": "corner cutting: both sides walls, mode 1"
+  "desc": "corner cutting: both sides walls, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_008",
   "task": 4,
   "kind": "whitebox",
-  "desc": "corner cutting: one side wall, mode 2"
+  "desc": "corner cutting: one side wall, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_009",
   "task": 4,
   "kind": "whitebox",
-  "desc": "diagonal next to swamp is allowed, mode 2"
+  "desc": "diagonal next to swamp is allowed, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_010",
   "task": 4,
   "kind": "whitebox",
-  "desc": "swamp wall: through (cost 2) vs around, mode 1"
+  "desc": "swamp wall: through (cost 2) vs around, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_011",
   "task": 4,
   "kind": "whitebox",
-  "desc": "swamp wall: through (cost 2) vs around, mode 2"
+  "desc": "swamp wall: through (cost 2) vs around, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_012",
   "task": 4,
   "kind": "whitebox",
-  "desc": "goal enclosed by walls, mode 1"
+  "desc": "goal enclosed by walls, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_013",
   "task": 4,
   "kind": "whitebox",
-  "desc": "start enclosed by walls, mode 1"
+  "desc": "start enclosed by walls, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_014",
   "task": 4,
   "kind": "whitebox",
-  "desc": "open 20x20 diagonal, mode 1"
+  "desc": "open 20x20 diagonal, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_015",
   "task": 4,
   "kind": "whitebox",
-  "desc": "open 20x20 diagonal, mode 2"
+  "desc": "open 20x20 diagonal, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_016",
   "task": 4,
   "kind": "whitebox",
-  "desc": "symmetric grid, equal-cost paths (tie-break), mode 1"
+  "desc": "symmetric grid, equal-cost paths (tie-break), mode 1",
+  "tie_sensitive": true
  },
  {
   "id": "t4_017",
   "task": 4,
   "kind": "whitebox",
-  "desc": "symmetric grid, equal-cost paths (tie-break), mode 2"
+  "desc": "symmetric grid, equal-cost paths (tie-break), mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t4_018",
   "task": 4,
   "kind": "whitebox",
-  "desc": "snake maze 9x9, mode 1"
+  "desc": "snake maze 9x9, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_019",
   "task": 4,
   "kind": "whitebox",
-  "desc": "snake maze 9x9, mode 2"
+  "desc": "snake maze 9x9, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_020",
   "task": 4,
   "kind": "whitebox",
-  "desc": "all swamp 5x5, mode 1"
+  "desc": "all swamp 5x5, mode 1",
+  "tie_sensitive": true
  },
  {
   "id": "t4_021",
   "task": 4,
   "kind": "whitebox",
-  "desc": "all swamp 5x5, mode 2"
+  "desc": "all swamp 5x5, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_022",
   "task": 4,
   "kind": "whitebox",
-  "desc": "large open 60x60, mode 2"
+  "desc": "large open 60x60, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_023",
   "task": 4,
   "kind": "whitebox",
-  "desc": "100x100 random terrain corner to corner, mode 2"
+  "desc": "100x100 random terrain corner to corner, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_024",
   "task": 4,
   "kind": "random",
-  "desc": "random 24x27 walls 0.3 swamp 0, mode 1"
+  "desc": "random 24x27 walls 0.3 swamp 0, mode 1",
+  "tie_sensitive": true
  },
  {
   "id": "t4_025",
   "task": 4,
   "kind": "random",
-  "desc": "random 10x10 walls 0 swamp 0, mode 2"
+  "desc": "random 10x10 walls 0 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_026",
   "task": 4,
   "kind": "random",
-  "desc": "random 18x21 walls 0 swamp 0.1, mode 2"
+  "desc": "random 18x21 walls 0 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_027",
   "task": 4,
   "kind": "random",
-  "desc": "random 24x25 walls 0.3 swamp 0.3, mode 1"
+  "desc": "random 24x25 walls 0.3 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_028",
   "task": 4,
   "kind": "random",
-  "desc": "random 13x7 walls 0.3 swamp 0.1, mode 2"
+  "desc": "random 13x7 walls 0.3 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_029",
   "task": 4,
   "kind": "random",
-  "desc": "random 11x30 walls 0 swamp 0.1, mode 1"
+  "desc": "random 11x30 walls 0 swamp 0.1, mode 1",
+  "tie_sensitive": true
  },
  {
   "id": "t4_030",
   "task": 4,
   "kind": "random",
-  "desc": "random 28x32 walls 0.3 swamp 0, mode 1"
+  "desc": "random 28x32 walls 0.3 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_031",
   "task": 4,
   "kind": "random",
-  "desc": "random 29x13 walls 0 swamp 0, mode 1"
+  "desc": "random 29x13 walls 0 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_032",
   "task": 4,
   "kind": "random",
-  "desc": "random 39x6 walls 0.35 swamp 0.1, mode 2"
+  "desc": "random 39x6 walls 0.35 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_033",
   "task": 4,
   "kind": "random",
-  "desc": "random 36x40 walls 0.1 swamp 0.1, mode 2"
+  "desc": "random 36x40 walls 0.1 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_034",
   "task": 4,
   "kind": "random",
-  "desc": "random 28x13 walls 0.35 swamp 0.3, mode 2"
+  "desc": "random 28x13 walls 0.35 swamp 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_035",
   "task": 4,
   "kind": "random",
-  "desc": "random 39x7 walls 0.3 swamp 0.3, mode 2"
+  "desc": "random 39x7 walls 0.3 swamp 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_036",
   "task": 4,
   "kind": "random",
-  "desc": "random 7x32 walls 0.3 swamp 0.1, mode 2"
+  "desc": "random 7x32 walls 0.3 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_037",
   "task": 4,
   "kind": "random",
-  "desc": "random 30x39 walls 0.2 swamp 0, mode 2"
+  "desc": "random 30x39 walls 0.2 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_038",
   "task": 4,
   "kind": "random",
-  "desc": "random 27x3 walls 0.35 swamp 0.3, mode 1"
+  "desc": "random 27x3 walls 0.35 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_039",
   "task": 4,
   "kind": "random",
-  "desc": "random 19x24 walls 0.3 swamp 0.3, mode 1"
+  "desc": "random 19x24 walls 0.3 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_040",
   "task": 4,
   "kind": "random",
-  "desc": "random 2x15 walls 0.3 swamp 0, mode 2"
+  "desc": "random 2x15 walls 0.3 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_041",
   "task": 4,
   "kind": "random",
-  "desc": "random 17x17 walls 0.1 swamp 0, mode 1"
+  "desc": "random 17x17 walls 0.1 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_042",
   "task": 4,
   "kind": "random",
-  "desc": "random 9x29 walls 0 swamp 0.1, mode 1"
+  "desc": "random 9x29 walls 0 swamp 0.1, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_043",
   "task": 4,
   "kind": "random",
-  "desc": "random 26x21 walls 0.35 swamp 0.3, mode 2"
+  "desc": "random 26x21 walls 0.35 swamp 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_044",
   "task": 4,
   "kind": "random",
-  "desc": "random 2x36 walls 0.3 swamp 0.1, mode 2"
+  "desc": "random 2x36 walls 0.3 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_045",
   "task": 4,
   "kind": "random",
-  "desc": "random 18x2 walls 0.3 swamp 0, mode 1"
+  "desc": "random 18x2 walls 0.3 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_046",
   "task": 4,
   "kind": "random",
-  "desc": "random 18x29 walls 0.35 swamp 0, mode 1"
+  "desc": "random 18x29 walls 0.35 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_047",
   "task": 4,
   "kind": "random",
-  "desc": "random 34x28 walls 0 swamp 0.1, mode 1"
+  "desc": "random 34x28 walls 0 swamp 0.1, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_048",
   "task": 4,
   "kind": "random",
-  "desc": "random 34x37 walls 0.3 swamp 0, mode 2"
+  "desc": "random 34x37 walls 0.3 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_049",
   "task": 4,
   "kind": "random",
-  "desc": "random 26x9 walls 0.2 swamp 0.3, mode 1"
+  "desc": "random 26x9 walls 0.2 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_050",
   "task": 4,
   "kind": "random",
-  "desc": "random 34x23 walls 0.2 swamp 0.3, mode 2"
+  "desc": "random 34x23 walls 0.2 swamp 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_051",
   "task": 4,
   "kind": "random",
-  "desc": "random 10x4 walls 0.35 swamp 0.3, mode 1"
+  "desc": "random 10x4 walls 0.35 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_052",
   "task": 4,
   "kind": "random",
-  "desc": "random 22x4 walls 0 swamp 0.3, mode 1"
+  "desc": "random 22x4 walls 0 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_053",
   "task": 4,
   "kind": "random",
-  "desc": "random 7x22 walls 0.35 swamp 0.3, mode 2"
+  "desc": "random 7x22 walls 0.35 swamp 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_054",
   "task": 4,
   "kind": "random",
-  "desc": "random 36x21 walls 0.35 swamp 0.3, mode 1"
+  "desc": "random 36x21 walls 0.35 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_055",
   "task": 4,
   "kind": "random",
-  "desc": "random 29x32 walls 0.35 swamp 0.3, mode 1"
+  "desc": "random 29x32 walls 0.35 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_056",
   "task": 4,
   "kind": "random",
-  "desc": "random 12x22 walls 0.3 swamp 0, mode 1"
+  "desc": "random 12x22 walls 0.3 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_057",
   "task": 4,
   "kind": "random",
-  "desc": "random 12x16 walls 0.35 swamp 0.1, mode 1"
+  "desc": "random 12x16 walls 0.35 swamp 0.1, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_058",
   "task": 4,
   "kind": "random",
-  "desc": "random 35x11 walls 0.1 swamp 0, mode 1"
+  "desc": "random 35x11 walls 0.1 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_059",
   "task": 4,
   "kind": "random",
-  "desc": "random 13x36 walls 0.3 swamp 0, mode 2"
+  "desc": "random 13x36 walls 0.3 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_060",
   "task": 4,
   "kind": "random",
-  "desc": "random 35x28 walls 0.2 swamp 0.3, mode 1"
+  "desc": "random 35x28 walls 0.2 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_061",
   "task": 4,
   "kind": "random",
-  "desc": "random 25x27 walls 0.3 swamp 0.3, mode 1"
+  "desc": "random 25x27 walls 0.3 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_062",
   "task": 4,
   "kind": "random",
-  "desc": "random 24x28 walls 0 swamp 0.1, mode 2"
+  "desc": "random 24x28 walls 0 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_063",
   "task": 4,
   "kind": "random",
-  "desc": "random 20x19 walls 0 swamp 0.1, mode 1"
+  "desc": "random 20x19 walls 0 swamp 0.1, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_064",
   "task": 4,
   "kind": "random",
-  "desc": "random 38x6 walls 0.3 swamp 0.1, mode 1"
+  "desc": "random 38x6 walls 0.3 swamp 0.1, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_065",
   "task": 4,
   "kind": "random",
-  "desc": "random 29x33 walls 0 swamp 0.1, mode 2"
+  "desc": "random 29x33 walls 0 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_066",
   "task": 4,
   "kind": "random",
-  "desc": "random 2x38 walls 0.2 swamp 0.3, mode 2"
+  "desc": "random 2x38 walls 0.2 swamp 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_067",
   "task": 4,
   "kind": "random",
-  "desc": "random 19x16 walls 0 swamp 0, mode 1"
+  "desc": "random 19x16 walls 0 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_068",
   "task": 4,
   "kind": "random",
-  "desc": "random 3x18 walls 0 swamp 0, mode 1"
+  "desc": "random 3x18 walls 0 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_069",
   "task": 4,
   "kind": "random",
-  "desc": "random 26x40 walls 0 swamp 0.1, mode 2"
+  "desc": "random 26x40 walls 0 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_070",
   "task": 4,
   "kind": "random",
-  "desc": "random 36x26 walls 0.35 swamp 0.1, mode 1"
+  "desc": "random 36x26 walls 0.35 swamp 0.1, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_071",
   "task": 4,
   "kind": "random",
-  "desc": "random 32x25 walls 0.35 swamp 0, mode 1"
+  "desc": "random 32x25 walls 0.35 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_072",
   "task": 4,
   "kind": "random",
-  "desc": "random 20x25 walls 0.2 swamp 0, mode 2"
+  "desc": "random 20x25 walls 0.2 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_073",
   "task": 4,
   "kind": "random",
-  "desc": "random 21x40 walls 0.2 swamp 0, mode 1"
+  "desc": "random 21x40 walls 0.2 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_074",
   "task": 4,
   "kind": "random",
-  "desc": "random 13x9 walls 0.3 swamp 0, mode 2"
+  "desc": "random 13x9 walls 0.3 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_075",
   "task": 4,
   "kind": "random",
-  "desc": "random 13x20 walls 0.3 swamp 0.3, mode 1"
+  "desc": "random 13x20 walls 0.3 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_076",
   "task": 4,
   "kind": "random",
-  "desc": "random 31x11 walls 0.1 swamp 0, mode 1"
+  "desc": "random 31x11 walls 0.1 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_077",
   "task": 4,
   "kind": "random",
-  "desc": "random 27x35 walls 0.35 swamp 0, mode 1"
+  "desc": "random 27x35 walls 0.35 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_078",
   "task": 4,
   "kind": "random",
-  "desc": "random 16x7 walls 0.1 swamp 0, mode 2"
+  "desc": "random 16x7 walls 0.1 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_079",
   "task": 4,
   "kind": "random",
-  "desc": "random 27x29 walls 0.3 swamp 0.3, mode 1"
+  "desc": "random 27x29 walls 0.3 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_080",
   "task": 4,
   "kind": "random",
-  "desc": "random 23x30 walls 0.3 swamp 0, mode 1"
+  "desc": "random 23x30 walls 0.3 swamp 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_081",
   "task": 4,
   "kind": "random",
-  "desc": "random 22x19 walls 0.35 swamp 0, mode 2"
+  "desc": "random 22x19 walls 0.35 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_082",
   "task": 4,
   "kind": "random",
-  "desc": "random 20x3 walls 0.1 swamp 0.3, mode 2"
+  "desc": "random 20x3 walls 0.1 swamp 0.3, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t4_083",
   "task": 4,
   "kind": "random",
-  "desc": "random 17x40 walls 0 swamp 0.3, mode 1"
+  "desc": "random 17x40 walls 0 swamp 0.3, mode 1",
+  "tie_sensitive": true
  },
  {
   "id": "t4_084",
   "task": 4,
   "kind": "random",
-  "desc": "random 39x29 walls 0.2 swamp 0.1, mode 1"
+  "desc": "random 39x29 walls 0.2 swamp 0.1, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_085",
   "task": 4,
   "kind": "random",
-  "desc": "random 4x21 walls 0.3 swamp 0, mode 2"
+  "desc": "random 4x21 walls 0.3 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_086",
   "task": 4,
   "kind": "random",
-  "desc": "random 14x39 walls 0.3 swamp 0, mode 2"
+  "desc": "random 14x39 walls 0.3 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_087",
   "task": 4,
   "kind": "random",
-  "desc": "random 37x7 walls 0.1 swamp 0, mode 2"
+  "desc": "random 37x7 walls 0.1 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_088",
   "task": 4,
   "kind": "random",
-  "desc": "random 38x32 walls 0.3 swamp 0.3, mode 1"
+  "desc": "random 38x32 walls 0.3 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_089",
   "task": 4,
   "kind": "random",
-  "desc": "random 5x15 walls 0.3 swamp 0, mode 2"
+  "desc": "random 5x15 walls 0.3 swamp 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_090",
   "task": 4,
   "kind": "random",
-  "desc": "random 34x21 walls 0.1 swamp 0.3, mode 1"
+  "desc": "random 34x21 walls 0.1 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_091",
   "task": 4,
   "kind": "random",
-  "desc": "random 29x28 walls 0.1 swamp 0.1, mode 2"
+  "desc": "random 29x28 walls 0.1 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_092",
   "task": 4,
   "kind": "random",
-  "desc": "random 8x9 walls 0 swamp 0.1, mode 1"
+  "desc": "random 8x9 walls 0 swamp 0.1, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_093",
   "task": 4,
   "kind": "random",
-  "desc": "random 35x30 walls 0.3 swamp 0.3, mode 2"
+  "desc": "random 35x30 walls 0.3 swamp 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_094",
   "task": 4,
   "kind": "random",
-  "desc": "random 4x31 walls 0.35 swamp 0.3, mode 1"
+  "desc": "random 4x31 walls 0.35 swamp 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t4_095",
   "task": 4,
   "kind": "random",
-  "desc": "random 5x27 walls 0 swamp 0.1, mode 2"
+  "desc": "random 5x27 walls 0 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_096",
   "task": 4,
   "kind": "random",
-  "desc": "random 24x31 walls 0.1 swamp 0.3, mode 2"
+  "desc": "random 24x31 walls 0.1 swamp 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_097",
   "task": 4,
   "kind": "random",
-  "desc": "random 10x20 walls 0.3 swamp 0.1, mode 1"
+  "desc": "random 10x20 walls 0.3 swamp 0.1, mode 1",
+  "tie_sensitive": true
  },
  {
   "id": "t4_098",
   "task": 4,
   "kind": "random",
-  "desc": "random 27x31 walls 0.2 swamp 0.1, mode 2"
+  "desc": "random 27x31 walls 0.2 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_099",
   "task": 4,
   "kind": "random",
-  "desc": "random 25x28 walls 0 swamp 0.1, mode 2"
+  "desc": "random 25x28 walls 0 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t4_100",
   "task": 4,
   "kind": "random",
-  "desc": "random 35x5 walls 0.3 swamp 0.1, mode 2"
+  "desc": "random 35x5 walls 0.3 swamp 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_001",
   "task": 5,
   "kind": "whitebox",
-  "desc": "start == exit, mode 1"
+  "desc": "start == exit, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_002",
   "task": 5,
   "kind": "whitebox",
-  "desc": "straight line, no bend, mode 1"
+  "desc": "straight line, no bend, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_003",
   "task": 5,
   "kind": "whitebox",
-  "desc": "L-shape: one bend forced, mode 1"
+  "desc": "L-shape: one bend forced, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_004",
   "task": 5,
   "kind": "whitebox",
-  "desc": "L-shape: one bend forced, mode 2"
+  "desc": "L-shape: one bend forced, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_005",
   "task": 5,
   "kind": "whitebox",
-  "desc": "report example 4x6, mode 1"
+  "desc": "report example 4x6, mode 1",
+  "tie_sensitive": true
  },
  {
   "id": "t5_006",
   "task": 5,
   "kind": "whitebox",
-  "desc": "report example 4x6, mode 2"
+  "desc": "report example 4x6, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_007",
   "task": 5,
   "kind": "whitebox",
-  "desc": "corner cutting allowed through gap, mode 1"
+  "desc": "corner cutting allowed through gap, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_008",
   "task": 5,
   "kind": "whitebox",
-  "desc": "up then up-right counts as a bend, mode 1"
+  "desc": "up then up-right counts as a bend, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_009",
   "task": 5,
   "kind": "whitebox",
-  "desc": "diagonal to other diagonal is a bend, mode 1"
+  "desc": "diagonal to other diagonal is a bend, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_010",
   "task": 5,
   "kind": "whitebox",
-  "desc": "exit unreachable, mode 1"
+  "desc": "exit unreachable, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_011",
   "task": 5,
   "kind": "whitebox",
-  "desc": "open 10x10 corner to corner, mode 1"
+  "desc": "open 10x10 corner to corner, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_012",
   "task": 5,
   "kind": "whitebox",
-  "desc": "open 10x10 corner to corner, mode 2"
+  "desc": "open 10x10 corner to corner, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_013",
   "task": 5,
   "kind": "whitebox",
-  "desc": "open 10x10, not on a diagonal, mode 1"
+  "desc": "open 10x10, not on a diagonal, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_014",
   "task": 5,
   "kind": "whitebox",
-  "desc": "open 10x10, not on a diagonal, mode 2"
+  "desc": "open 10x10, not on a diagonal, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_015",
   "task": 5,
   "kind": "whitebox",
-  "desc": "1x10 row, mode 2"
+  "desc": "1x10 row, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_016",
   "task": 5,
   "kind": "whitebox",
-  "desc": "10x1 column, mode 2"
+  "desc": "10x1 column, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_017",
   "task": 5,
   "kind": "whitebox",
-  "desc": "spiral, mode 1"
+  "desc": "spiral, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_018",
   "task": 5,
   "kind": "whitebox",
-  "desc": "spiral, mode 2"
+  "desc": "spiral, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_019",
   "task": 5,
   "kind": "whitebox",
-  "desc": "two equal routes (tie-break), mode 1"
+  "desc": "two equal routes (tie-break), mode 1",
+  "tie_sensitive": true
  },
  {
   "id": "t5_020",
   "task": 5,
   "kind": "whitebox",
-  "desc": "two equal routes (tie-break), mode 2"
+  "desc": "two equal routes (tie-break), mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_021",
   "task": 5,
   "kind": "whitebox",
-  "desc": "zigzag vs straight lanes, mode 1"
+  "desc": "zigzag vs straight lanes, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_022",
   "task": 5,
   "kind": "whitebox",
-  "desc": "zigzag vs straight lanes, mode 2"
+  "desc": "zigzag vs straight lanes, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_023",
   "task": 5,
   "kind": "whitebox",
-  "desc": "4x25 (m*n = 100), mode 2"
+  "desc": "4x25 (m*n = 100), mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_024",
   "task": 5,
   "kind": "whitebox",
-  "desc": "25x4 (m*n = 100), mode 2"
+  "desc": "25x4 (m*n = 100), mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_025",
   "task": 5,
   "kind": "random",
-  "desc": "random 5x9 walls 0.2, mode 2"
+  "desc": "random 5x9 walls 0.2, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_026",
   "task": 5,
   "kind": "random",
-  "desc": "random 20x3 walls 0, mode 2"
+  "desc": "random 20x3 walls 0, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_027",
   "task": 5,
   "kind": "random",
-  "desc": "random 10x5 walls 0.2, mode 2"
+  "desc": "random 10x5 walls 0.2, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_028",
   "task": 5,
   "kind": "random",
-  "desc": "random 14x2 walls 0.2, mode 1"
+  "desc": "random 14x2 walls 0.2, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_029",
   "task": 5,
   "kind": "random",
-  "desc": "random 20x1 walls 0.2, mode 2"
+  "desc": "random 20x1 walls 0.2, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_030",
   "task": 5,
   "kind": "random",
-  "desc": "random 15x4 walls 0.1, mode 2"
+  "desc": "random 15x4 walls 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_031",
   "task": 5,
   "kind": "random",
-  "desc": "random 15x5 walls 0.2, mode 2"
+  "desc": "random 15x5 walls 0.2, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_032",
   "task": 5,
   "kind": "random",
-  "desc": "random 11x6 walls 0.2, mode 1"
+  "desc": "random 11x6 walls 0.2, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_033",
   "task": 5,
   "kind": "random",
-  "desc": "random 15x6 walls 0.1, mode 2"
+  "desc": "random 15x6 walls 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_034",
   "task": 5,
   "kind": "random",
-  "desc": "random 11x3 walls 0.3, mode 2"
+  "desc": "random 11x3 walls 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_035",
   "task": 5,
   "kind": "random",
-  "desc": "random 17x5 walls 0.2, mode 2"
+  "desc": "random 17x5 walls 0.2, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_036",
   "task": 5,
   "kind": "random",
-  "desc": "random 12x5 walls 0.2, mode 2"
+  "desc": "random 12x5 walls 0.2, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_037",
   "task": 5,
   "kind": "random",
-  "desc": "random 15x5 walls 0, mode 1"
+  "desc": "random 15x5 walls 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_038",
   "task": 5,
   "kind": "random",
-  "desc": "random 10x10 walls 0.35, mode 1"
+  "desc": "random 10x10 walls 0.35, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_039",
   "task": 5,
   "kind": "random",
-  "desc": "random 18x3 walls 0, mode 1"
+  "desc": "random 18x3 walls 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_040",
   "task": 5,
   "kind": "random",
-  "desc": "random 5x1 walls 0.35, mode 2"
+  "desc": "random 5x1 walls 0.35, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_041",
   "task": 5,
   "kind": "random",
-  "desc": "random 11x7 walls 0.1, mode 1"
+  "desc": "random 11x7 walls 0.1, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_042",
   "task": 5,
   "kind": "random",
-  "desc": "random 20x1 walls 0.2, mode 2"
+  "desc": "random 20x1 walls 0.2, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_043",
   "task": 5,
   "kind": "random",
-  "desc": "random 3x19 walls 0.35, mode 2"
+  "desc": "random 3x19 walls 0.35, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_044",
   "task": 5,
   "kind": "random",
-  "desc": "random 9x7 walls 0, mode 1"
+  "desc": "random 9x7 walls 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_045",
   "task": 5,
   "kind": "random",
-  "desc": "random 7x3 walls 0.2, mode 2"
+  "desc": "random 7x3 walls 0.2, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_046",
   "task": 5,
   "kind": "random",
-  "desc": "random 4x5 walls 0, mode 1"
+  "desc": "random 4x5 walls 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_047",
   "task": 5,
   "kind": "random",
-  "desc": "random 20x4 walls 0.2, mode 1"
+  "desc": "random 20x4 walls 0.2, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_048",
   "task": 5,
   "kind": "random",
-  "desc": "random 15x6 walls 0, mode 1"
+  "desc": "random 15x6 walls 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_049",
   "task": 5,
   "kind": "random",
-  "desc": "random 20x4 walls 0.35, mode 1"
+  "desc": "random 20x4 walls 0.35, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_050",
   "task": 5,
   "kind": "random",
-  "desc": "random 19x3 walls 0, mode 2"
+  "desc": "random 19x3 walls 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_051",
   "task": 5,
   "kind": "random",
-  "desc": "random 4x4 walls 0.35, mode 1"
+  "desc": "random 4x4 walls 0.35, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_052",
   "task": 5,
   "kind": "random",
-  "desc": "random 13x3 walls 0, mode 1"
+  "desc": "random 13x3 walls 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_053",
   "task": 5,
   "kind": "random",
-  "desc": "random 9x10 walls 0.3, mode 1"
+  "desc": "random 9x10 walls 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_054",
   "task": 5,
   "kind": "random",
-  "desc": "random 14x4 walls 0, mode 2"
+  "desc": "random 14x4 walls 0, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_055",
   "task": 5,
   "kind": "random",
-  "desc": "random 10x3 walls 0, mode 2"
+  "desc": "random 10x3 walls 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_056",
   "task": 5,
   "kind": "random",
-  "desc": "random 12x7 walls 0, mode 1"
+  "desc": "random 12x7 walls 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_057",
   "task": 5,
   "kind": "random",
-  "desc": "random 9x11 walls 0, mode 2"
+  "desc": "random 9x11 walls 0, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_058",
   "task": 5,
   "kind": "random",
-  "desc": "random 14x6 walls 0.3, mode 2"
+  "desc": "random 14x6 walls 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_059",
   "task": 5,
   "kind": "random",
-  "desc": "random 20x3 walls 0.2, mode 1"
+  "desc": "random 20x3 walls 0.2, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_060",
   "task": 5,
   "kind": "random",
-  "desc": "random 5x4 walls 0.2, mode 1"
+  "desc": "random 5x4 walls 0.2, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_061",
   "task": 5,
   "kind": "random",
-  "desc": "random 20x4 walls 0.35, mode 1"
+  "desc": "random 20x4 walls 0.35, mode 1",
+  "tie_sensitive": true
  },
  {
   "id": "t5_062",
   "task": 5,
   "kind": "random",
-  "desc": "random 3x30 walls 0.3, mode 1"
+  "desc": "random 3x30 walls 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_063",
   "task": 5,
   "kind": "random",
-  "desc": "random 12x8 walls 0.3, mode 2"
+  "desc": "random 12x8 walls 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_064",
   "task": 5,
   "kind": "random",
-  "desc": "random 11x5 walls 0.1, mode 2"
+  "desc": "random 11x5 walls 0.1, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_065",
   "task": 5,
   "kind": "random",
-  "desc": "random 18x5 walls 0, mode 1"
+  "desc": "random 18x5 walls 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_066",
   "task": 5,
   "kind": "random",
-  "desc": "random 9x9 walls 0, mode 2"
+  "desc": "random 9x9 walls 0, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_067",
   "task": 5,
   "kind": "random",
-  "desc": "random 18x1 walls 0.35, mode 1"
+  "desc": "random 18x1 walls 0.35, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_068",
   "task": 5,
   "kind": "random",
-  "desc": "random 8x12 walls 0.2, mode 1"
+  "desc": "random 8x12 walls 0.2, mode 1",
+  "tie_sensitive": true
  },
  {
   "id": "t5_069",
   "task": 5,
   "kind": "random",
-  "desc": "random 7x2 walls 0.1, mode 1"
+  "desc": "random 7x2 walls 0.1, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_070",
   "task": 5,
   "kind": "random",
-  "desc": "random 16x6 walls 0.1, mode 2"
+  "desc": "random 16x6 walls 0.1, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_071",
   "task": 5,
   "kind": "random",
-  "desc": "random 4x1 walls 0.2, mode 2"
+  "desc": "random 4x1 walls 0.2, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_072",
   "task": 5,
   "kind": "random",
-  "desc": "random 12x7 walls 0.35, mode 2"
+  "desc": "random 12x7 walls 0.35, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_073",
   "task": 5,
   "kind": "random",
-  "desc": "random 5x5 walls 0, mode 1"
+  "desc": "random 5x5 walls 0, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_074",
   "task": 5,
   "kind": "random",
-  "desc": "random 10x2 walls 0.35, mode 1"
+  "desc": "random 10x2 walls 0.35, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_075",
   "task": 5,
   "kind": "random",
-  "desc": "random 20x3 walls 0.1, mode 1"
+  "desc": "random 20x3 walls 0.1, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_076",
   "task": 5,
   "kind": "random",
-  "desc": "random 10x4 walls 0.35, mode 1"
+  "desc": "random 10x4 walls 0.35, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_077",
   "task": 5,
   "kind": "random",
-  "desc": "random 15x3 walls 0.3, mode 1"
+  "desc": "random 15x3 walls 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_078",
   "task": 5,
   "kind": "random",
-  "desc": "random 6x2 walls 0.2, mode 2"
+  "desc": "random 6x2 walls 0.2, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_079",
   "task": 5,
   "kind": "random",
-  "desc": "random 2x9 walls 0.1, mode 2"
+  "desc": "random 2x9 walls 0.1, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_080",
   "task": 5,
   "kind": "random",
-  "desc": "random 4x6 walls 0.3, mode 2"
+  "desc": "random 4x6 walls 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_081",
   "task": 5,
   "kind": "random",
-  "desc": "random 15x2 walls 0.35, mode 2"
+  "desc": "random 15x2 walls 0.35, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_082",
   "task": 5,
   "kind": "random",
-  "desc": "random 8x12 walls 0, mode 2"
+  "desc": "random 8x12 walls 0, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_083",
   "task": 5,
   "kind": "random",
-  "desc": "random 11x5 walls 0.3, mode 1"
+  "desc": "random 11x5 walls 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_084",
   "task": 5,
   "kind": "random",
-  "desc": "random 12x4 walls 0.3, mode 2"
+  "desc": "random 12x4 walls 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_085",
   "task": 5,
   "kind": "random",
-  "desc": "random 10x9 walls 0.3, mode 2"
+  "desc": "random 10x9 walls 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_086",
   "task": 5,
   "kind": "random",
-  "desc": "random 20x4 walls 0.35, mode 1"
+  "desc": "random 20x4 walls 0.35, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_087",
   "task": 5,
   "kind": "random",
-  "desc": "random 13x5 walls 0.35, mode 1"
+  "desc": "random 13x5 walls 0.35, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_088",
   "task": 5,
   "kind": "random",
-  "desc": "random 8x11 walls 0.3, mode 2"
+  "desc": "random 8x11 walls 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_089",
   "task": 5,
   "kind": "random",
-  "desc": "random 5x4 walls 0, mode 2"
+  "desc": "random 5x4 walls 0, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_090",
   "task": 5,
   "kind": "random",
-  "desc": "random 20x5 walls 0.1, mode 2"
+  "desc": "random 20x5 walls 0.1, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_091",
   "task": 5,
   "kind": "random",
-  "desc": "random 7x7 walls 0.35, mode 1"
+  "desc": "random 7x7 walls 0.35, mode 1",
+  "tie_sensitive": true
  },
  {
   "id": "t5_092",
   "task": 5,
   "kind": "random",
-  "desc": "random 6x10 walls 0.2, mode 2"
+  "desc": "random 6x10 walls 0.2, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_093",
   "task": 5,
   "kind": "random",
-  "desc": "random 12x5 walls 0.35, mode 2"
+  "desc": "random 12x5 walls 0.35, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_094",
   "task": 5,
   "kind": "random",
-  "desc": "random 8x6 walls 0, mode 2"
+  "desc": "random 8x6 walls 0, mode 2",
+  "tie_sensitive": true
  },
  {
   "id": "t5_095",
   "task": 5,
   "kind": "random",
-  "desc": "random 3x28 walls 0.35, mode 1"
+  "desc": "random 3x28 walls 0.35, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_096",
   "task": 5,
   "kind": "random",
-  "desc": "random 5x6 walls 0.3, mode 1"
+  "desc": "random 5x6 walls 0.3, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_097",
   "task": 5,
   "kind": "random",
-  "desc": "random 7x8 walls 0.2, mode 1"
+  "desc": "random 7x8 walls 0.2, mode 1",
+  "tie_sensitive": false
  },
  {
   "id": "t5_098",
   "task": 5,
   "kind": "random",
-  "desc": "random 15x3 walls 0.3, mode 2"
+  "desc": "random 15x3 walls 0.3, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_099",
   "task": 5,
   "kind": "random",
-  "desc": "random 16x2 walls 0.2, mode 2"
+  "desc": "random 16x2 walls 0.2, mode 2",
+  "tie_sensitive": false
  },
  {
   "id": "t5_100",
   "task": 5,
   "kind": "random",
-  "desc": "random 20x2 walls 0, mode 2"
+  "desc": "random 20x2 walls 0, mode 2",
+  "tie_sensitive": false
  }
 ]
