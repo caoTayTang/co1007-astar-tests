@@ -7,7 +7,7 @@
 Cần `g++` và Python 3.
 
 ```bash
-git clone <repo> && cd co1007-astar-tests
+git clone https://github.com/caoTayTang/co1007-astar-tests && cd co1007-astar-tests
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/pytest -n 8 --code=/đường/dẫn/tới/bài/của/bạn
 ```
